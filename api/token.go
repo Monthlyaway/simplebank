@@ -7,8 +7,8 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	db "github.com/techschool/simplebank/db/sqlc"
-	"github.com/techschool/simplebank/token"
+	db "github.com/Monthlyaway/simplebank/db/sqlc"
+	"github.com/Monthlyaway/simplebank/token"
 )
 
 type renewAccessTokenRequest struct {

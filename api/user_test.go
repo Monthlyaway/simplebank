@@ -14,9 +14,9 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/golang/mock/gomock"
 	"github.com/stretchr/testify/require"
-	mockdb "github.com/techschool/simplebank/db/mock"
-	db "github.com/techschool/simplebank/db/sqlc"
-	"github.com/techschool/simplebank/util"
+	mockdb "github.com/Monthlyaway/simplebank/db/mock"
+	db "github.com/Monthlyaway/simplebank/db/sqlc"
+	"github.com/Monthlyaway/simplebank/util"
 )
 
 type eqCreateUserParamsMatcher struct {

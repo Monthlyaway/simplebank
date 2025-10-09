@@ -7,10 +7,10 @@ import (
 	"time"
 
 	"github.com/stretchr/testify/require"
-	db "github.com/techschool/simplebank/db/sqlc"
-	"github.com/techschool/simplebank/token"
-	"github.com/techschool/simplebank/util"
-	"github.com/techschool/simplebank/worker"
+	db "github.com/Monthlyaway/simplebank/db/sqlc"
+	"github.com/Monthlyaway/simplebank/token"
+	"github.com/Monthlyaway/simplebank/util"
+	"github.com/Monthlyaway/simplebank/worker"
 	"google.golang.org/grpc/metadata"
 )
 

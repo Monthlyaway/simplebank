@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/techschool/simplebank/token"
+	"github.com/Monthlyaway/simplebank/token"
 	"google.golang.org/grpc/metadata"
 )
 

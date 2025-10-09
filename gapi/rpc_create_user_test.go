@@ -9,12 +9,12 @@ import (
 
 	"github.com/golang/mock/gomock"
 	"github.com/stretchr/testify/require"
-	mockdb "github.com/techschool/simplebank/db/mock"
-	db "github.com/techschool/simplebank/db/sqlc"
-	"github.com/techschool/simplebank/pb"
-	"github.com/techschool/simplebank/util"
-	"github.com/techschool/simplebank/worker"
-	mockwk "github.com/techschool/simplebank/worker/mock"
+	mockdb "github.com/Monthlyaway/simplebank/db/mock"
+	db "github.com/Monthlyaway/simplebank/db/sqlc"
+	"github.com/Monthlyaway/simplebank/pb"
+	"github.com/Monthlyaway/simplebank/util"
+	"github.com/Monthlyaway/simplebank/worker"
+	mockwk "github.com/Monthlyaway/simplebank/worker/mock"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 )

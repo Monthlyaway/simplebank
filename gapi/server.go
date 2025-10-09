@@ -3,11 +3,11 @@ package gapi
 import (
 	"fmt"
 
-	db "github.com/techschool/simplebank/db/sqlc"
-	"github.com/techschool/simplebank/pb"
-	"github.com/techschool/simplebank/token"
-	"github.com/techschool/simplebank/util"
-	"github.com/techschool/simplebank/worker"
+	db "github.com/Monthlyaway/simplebank/db/sqlc"
+	"github.com/Monthlyaway/simplebank/pb"
+	"github.com/Monthlyaway/simplebank/token"
+	"github.com/Monthlyaway/simplebank/util"
+	"github.com/Monthlyaway/simplebank/worker"
 )
 
 // Server serves gRPC requests for our banking service.
